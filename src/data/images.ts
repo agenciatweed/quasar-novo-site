@@ -56,6 +56,7 @@ export const slots: Record<string, Slot> = {
   'sobre-hero': { kind: 'art', mobile: true, alt: 'Sede corporativa envidraçada ao anoitecer' },
   'sobre-presenca': { kind: 'art', mobile: true, alt: 'Brasil e América do Norte conectados por trilhas de luz' },
   'andre-silva': { kind: 'photo', alt: 'André Machado da Silva' },
+  'gladys': { kind: 'photo', alt: 'Gladys' },
   // Páginas de categoria
   'cat-consultoria': { kind: 'art', mobile: true, alt: 'Consultores e diretoria em sessão de estratégia' },
   'cat-servicos-gerenciados': { kind: 'art', mobile: true, alt: 'Centro de operações de segurança em funcionamento 24x7' },

@@ -9,16 +9,16 @@ boardQuestion: "Quem, na nossa empresa, traduz risco cibernético e de IA para a
 sources:
   - label: "AI Summit Brasil — perfil de Jorge Muzy"
     url: "https://aisummit.ia.br/"
-review: "Texto a validar com Jorge Muzy e André Silva: confirmar trajetórias, títulos e a motivação da fundação. Jorge é o fundador; André integra o Management. Não contém citações atribuídas a eles."
+review: "Texto a validar com Jorge Muzy e André Silva: confirmar trajetórias, títulos e a motivação da fundação. Jorge é o fundador e CEO; André é o CTO; Gladys, a CRO. Não contém citações atribuídas a eles."
 ---
 
 Toda empresa nasce de uma inquietação. A da Quasar pode ser resumida em uma constatação simples: quase ninguém explica Inteligência Artificial ofensiva e risco quântico na língua do conselho. Enquanto o tema avança em velocidade inédita, as decisões continuam sendo tomadas com informação técnica demais — ou de menos.
 
 ## O fundador e a liderança
 
-**Jorge Muzy**, fundador da Quasar, construiu mais de quatro décadas de carreira corporativa como CEO e em posições C-level, em empresas como Icon Aviation, EMS, Amil e Ibmec. Na última década, voltou-se à aplicação corporativa e à governança da IA generativa. É chairman do Instituto Valor, fundador e CEO da AINEWS e idealizador do AI Summit Brasil, um dos principais encontros sobre Inteligência Artificial do país. Conhece, por experiência própria, a pressão de quem senta na cadeira de decisão.
+**Jorge Muzy**, fundador e CEO da Quasar, construiu mais de quatro décadas de carreira corporativa como CEO e em posições C-level, em empresas como Icon Aviation, EMS, Amil e Ibmec. Na última década, voltou-se à aplicação corporativa e à governança da IA generativa. É chairman do Instituto Valor, fundador e CEO da AINEWS e idealizador do AI Summit Brasil, um dos principais encontros sobre Inteligência Artificial do país. Conhece, por experiência própria, a pressão de quem senta na cadeira de decisão.
 
-**André Machado da Silva**, que integra o Management da Quasar, é consultor internacional de segurança cibernética e especialista em riscos cibernéticos. Mestre em Ciências Administrativas com especialização em Segurança da Computação, no Canadá, e engenheiro eletrônico formado no Brasil, atua na interseção entre riscos cibernéticos, governança de IA e continuidade de negócios. É keynote speaker no AI Summit Brasil, em Salvador e em São Paulo.
+**André Machado da Silva**, CTO da Quasar, é consultor internacional de segurança cibernética e especialista em riscos cibernéticos. Mestre em Ciências Administrativas com especialização em Segurança da Computação, no Canadá, e engenheiro eletrônico formado no Brasil, atua na interseção entre riscos cibernéticos, governança de IA e continuidade de negócios. É keynote speaker no AI Summit Brasil, em Salvador e em São Paulo.
 
 Uma trajetória olha para a empresa de cima, a partir do conselho e da diretoria. A outra olha de dentro, a partir dos controles, das ameaças e dos frameworks internacionais. A Quasar é o ponto em que essas duas visões se encontram.
 

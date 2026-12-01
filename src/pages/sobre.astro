@@ -11,7 +11,7 @@ import { isReady } from '../data/images';
 
 const leaders = [
   {
-    name: 'Jorge Muzy', role: 'Fundador e porta-voz', photo: '/team/jorge-muzy.png',
+    name: 'Jorge Muzy', role: 'Fundador · CEO', photo: '/team/jorge-muzy.jpg', slot: null,
     bio: [
       'Mais de 40 anos de carreira corporativa, como CEO e em posições C-level em empresas como Icon Aviation, EMS, Amil e Ibmec. Na última década, dedica-se à aplicação corporativa e à governança da IA generativa.',
       'Chairman do Instituto Valor, fundador e CEO da AINEWS e idealizador do AI Summit Brasil. Autor do livro “Além dos Algoritmos” e de centenas de publicações sobre tecnologia, inovação e Inteligência Artificial.',
@@ -19,13 +19,15 @@ const leaders = [
     tags: ['Governança de IA', 'Estratégia C-level', 'AI Summit Brasil'],
   },
   {
-    name: 'André Machado da Silva', role: 'Management', photo: null,
+    name: 'André Machado da Silva', role: 'CTO', photo: null, slot: 'andre-silva',
     bio: [
       'Consultor internacional de segurança cibernética e especialista em riscos cibernéticos. Mestre em Ciências Administrativas com especialização em Segurança da Computação (Canadá) e Engenheiro Eletrônico (Brasil).',
       'Keynote Speaker no AI Summit Brasil (Salvador e São Paulo). Conecta boas práticas internacionais de governança de IA, frameworks globais e resiliência operacional às empresas brasileiras.',
     ],
     tags: ['Riscos cibernéticos', 'Frameworks globais', 'Canadá · Brasil'],
   },
+  // Gladys: nome completo, mini-bio e foto a receber.
+  { name: 'Gladys', role: 'CRO', photo: null, slot: 'gladys', bio: [] as string[], tags: [] as string[] },
 ];
 const commitments = [
   ['lock-keyhole', 'Sigilo absoluto', 'Nenhuma lacuna de cliente é exposta. Cases só anônimos ou autorizados por escrito.'],
@@ -78,20 +80,20 @@ const commitments = [
   </section>
 
   <section class="section" id="lideranca">
-    <span class="fx-side fx-side--left">// liderança executiva</span>
+    <span class="fx-side fx-side--left">// management</span>
     <div class="wrap">
-      <SectionHead title="Liderança" accent="executiva." lead="A liderança da Quasar fala diretamente com conselhos, CEOs, CFOs e diretores jurídicos." />
+      <SectionHead title="Management" accent="Quasar." lead="Quem conduz a Quasar e fala diretamente com conselhos, CEOs, CFOs e diretores jurídicos." />
       <div class="leaders">
         {leaders.map((l, i) => (
           <article class="leader card" data-reveal style={`--d:${i * 0.08}s`}>
             <div class="leader-photo hud" style="--hud-size:16px; --hud-inset:12px">
-              {l.photo ? <img src={l.photo} alt={l.name} width="800" height="1000" loading="lazy" /> : isReady('andre-silva') ? <Art id="andre-silva" alt={l.name} /> : <div class="leader-mono" role="img" aria-label={l.name}><span>{l.name.split(' ').filter((w) => w.length > 2).map((w) => w[0]).filter((_, k, a) => k === 0 || k === a.length - 1).join('')}</span></div>}
+              {l.photo ? <img src={l.photo} alt={l.name} width="800" height="1000" loading="lazy" /> : l.slot && isReady(l.slot) ? <Art id={l.slot} alt={l.name} /> : <div class="leader-mono" role="img" aria-label={l.name}><span>{l.name.split(' ').filter((w) => w.length > 2).map((w) => w[0]).filter((_, k, a) => k === 0 || k === a.length - 1).join('')}</span></div>}
             </div>
             <div class="leader-body">
               <p class="leader-role">{l.role}</p>
               <h3 class="leader-name">{l.name}</h3>
               {l.bio.map((b) => <p class="leader-bio">{b}</p>)}
-              <ul class="leader-tags">{l.tags.map((t) => <li class="chip">{t}</li>)}</ul>
+              {l.tags.length > 0 && <ul class="leader-tags">{l.tags.map((t) => <li class="chip">{t}</li>)}</ul>}
             </div>
           </article>
         ))}
