@@ -13,7 +13,7 @@ sources:
     url: "https://csrc.nist.gov/pubs/sp/800/207/final"
   - label: "CISA — Zero Trust Maturity Model"
     url: "https://www.cisa.gov/zero-trust-maturity-model"
-  - label: "Mapa de controles de cibersegurança em 6 camadas — AMSi Networks"
+  - label: "Modelo de defesa em 6 camadas — Quasar Technology"
 ---
 
 No primeiro episódio da série, falamos de quem decide. Agora vamos para o lugar por onde a maior parte dos ataques tenta entrar: a borda da rede — e o que existe logo atrás dela.

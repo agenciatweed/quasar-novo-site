@@ -10,7 +10,7 @@ import { seriesInfo, seriesOf } from '../data/articles';
 const series = seriesOf('fora-para-dentro');
 const episodeOf = (n: number) => series.find((a) => a.episode === n);
 ---
-<Base title="Metodologia: modelo de defesa em 6 camadas" description="O modelo de defesa em camadas da Quasar integra governança executiva e operação contínua em seis camadas interdependentes, com execução da AMSi Networks.">
+<Base title="Metodologia: modelo de defesa em 6 camadas" description="O modelo de defesa em camadas da Quasar integra governança executiva e operação contínua em seis camadas interdependentes, da estratégia à operação 24x7.">
   <PageHero img="metodologia-hero" title="Modelo de defesa em camadas" accent="Quasar." lead="Nossa metodologia integra governança executiva e operação contínua em seis camadas interdependentes. Em vez de adquirir ferramentas isoladas, sua empresa constrói resiliência mensurável contra interrupções, vazamentos e sanções regulatórias." crumbs={[{ label: 'Metodologia' }]} side="// arquitetura de defesa em profundidade">
     <a href="#as-6-camadas" class="btn btn-primary">Conhecer as 6 camadas<Icon name="arrow-right" /></a>
     <a href="/raio-x/" class="btn btn-ghost"><Icon name="scan-eye" />Avaliar minha empresa</a>
@@ -19,26 +19,30 @@ const episodeOf = (n: number) => series.find((a) => a.episode === n);
   <section class="section duo-sec">
     <div class="fx-grid" style="--gx:50%; --gy:20%"></div>
     <div class="wrap">
-      <SectionHead title="Quem antecipa," accent="quem sustenta." lead="O mapa de 6 camadas da AMSi Networks é a base de execução. A Quasar antecipa e desenha; a AMSi sustenta os controles em cada camada — e tudo é explicado na língua de quem decide." />
+      <SectionHead title="Antecipar e sustentar," accent="no mesmo modelo." lead="O modelo de 6 camadas da Quasar une as duas frentes: a consultoria antecipa e desenha; os serviços gerenciados sustentam os controles em cada camada — e tudo é explicado na língua de quem decide." />
       <div class="duo">
         <div class="duo-card card hud" data-reveal style="--hud-size:18px">
-          <img src="/brand/quasar-logo-white.svg" alt="Quasar Technology" width="160" height="59" class="duo-logo" loading="lazy" />
+          <p class="duo-k mono">Quasar · Frente 01</p>
+          <p class="duo-name">Consultoria Estratégica</p>
           <p class="duo-role">Antecipa e desenha</p>
           <ul>
             <li><Icon name="check" size={17} />Diagnóstico executivo e mapa de riscos por camada</li>
             <li><Icon name="check" size={17} />IA aplicada à defesa, segurança de modelos e prontidão pós-quântica</li>
             <li><Icon name="check" size={17} />Governança, conformidade e relatório para o conselho</li>
           </ul>
+          <a href="/consultoria/" class="link duo-more">Ver as frentes de consultoria<Icon name="arrow-right" /></a>
         </div>
         <div class="duo-link" aria-hidden="true"><span class="mono">+</span></div>
         <div class="duo-card card hud" data-reveal style="--d:.1s; --hud-size:18px">
-          <p class="duo-name">AMSi Networks</p>
+          <p class="duo-k mono">Quasar · Frente 02</p>
+          <p class="duo-name">Serviços Gerenciados</p>
           <p class="duo-role">Sustenta os controles</p>
           <ul>
             <li><Icon name="check" size={17} />Execução técnica dos controles em cada uma das 6 camadas</li>
             <li><Icon name="check" size={17} />Operação, monitoramento e manutenção da proteção</li>
-            <li><Icon name="check" size={17} />Revisão técnica das recomendações e evidências</li>
+            <li><Icon name="check" size={17} />Evidências e relatórios de evolução por camada</li>
           </ul>
+          <a href="/servicos-gerenciados/" class="link duo-more">Ver os serviços gerenciados<Icon name="arrow-right" /></a>
         </div>
       </div>
     </div>
@@ -92,7 +96,7 @@ const episodeOf = (n: number) => series.find((a) => a.episode === n);
           ['layers', 'Defesa em profundidade', 'Nenhum controle isolado é suficiente. Quando uma camada falha, a próxima contém o dano antes que ele chegue ao negócio.'],
           ['chart-no-axes-column', 'Resiliência mensurável', 'Cada camada tem escopo, risco mitigado e controles definidos — o que permite medir maturidade e evolução ao longo do tempo.'],
           ['landmark', 'Decisão no topo', 'O mapa traduz controles técnicos em risco, impacto, prioridade e prazo: a linguagem que conselho e diretoria usam para decidir.'],
-          ['handshake', 'Execução integrada', 'Estratégia e operação no mesmo modelo: a Quasar desenha e prioriza; a AMSi Networks sustenta os controles no dia a dia.'],
+          ['handshake', 'Execução integrada', 'Estratégia e operação no mesmo modelo: a consultoria da Quasar desenha e prioriza; os serviços gerenciados sustentam os controles no dia a dia.'],
         ].map(([ic, t, d], i) => (
           <div class="pr card" data-reveal style={`--d:${i * 0.06}s`}><span class="ico" style="--ico:50px"><Icon name={ic} /></span><h3 class="h3">{t}</h3><p>{d}</p></div>
         ))}
@@ -117,8 +121,10 @@ const episodeOf = (n: number) => series.find((a) => a.episode === n);
 <style>
   .duo { display: grid; grid-template-columns: 1fr auto 1fr; align-items: stretch; }
   .duo-card { padding: clamp(28px, 3.4vw, 48px); }
-  .duo-logo { height: 52px; width: auto; }
-  .duo-name { font-family: var(--font-display); font-weight: 800; font-size: 1.9rem; color: #fff; letter-spacing: -0.03em; line-height: 52px; }
+  .duo-card { display: flex; flex-direction: column; }
+  .duo-k { color: var(--cyan-hi); font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; }
+  .duo-name { margin-top: 10px; font-family: var(--font-display); font-weight: 800; font-size: clamp(1.5rem, 2.2vw, 1.9rem); color: #fff; letter-spacing: -0.03em; line-height: 1.15; }
+  .duo-more { margin-top: auto; padding-top: 26px; }
   .duo-role { margin-top: 22px; font-family: var(--font-display); font-weight: 800; font-size: 1.4rem; letter-spacing: -0.02em; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
   .duo-card ul { list-style: none; display: grid; gap: 12px; margin-top: 20px; }
   .duo-card li { display: flex; gap: 10px; color: var(--text-2); }

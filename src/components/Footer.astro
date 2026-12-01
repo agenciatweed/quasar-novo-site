@@ -14,7 +14,7 @@ const year = 2026;
         <div class="social">
           <a href={contacts.linkedin} target="_blank" rel="noopener" aria-label="LinkedIn"><Icon name="linkedin" size={17} /></a>
           <a href={contacts.instagram} target="_blank" rel="noopener" aria-label="Instagram"><Icon name="instagram" size={18} /></a>
-          <a href={`mailto:${contacts.people[0].email}`} aria-label="E-mail"><Icon name="mail" size={18} /></a>
+          <a href={`mailto:${contacts.email}`} aria-label="E-mail"><Icon name="mail" size={18} /></a>
         </div>
       </div>
       <nav class="cols" aria-label="Rodapé">
@@ -41,14 +41,15 @@ const year = 2026;
           </ul>
           <p class="ft ft-gap">Contato</p>
           <ul class="contact">
-            {contacts.people.map((p) => <li><a href={`mailto:${p.email}`}><Icon name="mail" size={15} />{p.email}</a></li>)}
-            <li><span><Icon name="map-pin" size={15} />Rio de Janeiro · Burnaby/Vancouver</span></li>
+            <li><a href={`mailto:${contacts.email}`}><Icon name="mail" size={15} />{contacts.email}</a></li>
+            <li><a href={contacts.phoneHref}><Icon name="phone" size={15} />{contacts.phone}</a></li>
+            <li><span><Icon name="map-pin" size={15} />{contacts.city}</span></li>
           </ul>
         </div>
       </nav>
     </div>
     <div class="bottom">
-      <p>© {year} Quasar Technology. Todos os direitos reservados. Em parceria com AMSi Networks.</p>
+      <p>© {year} Quasar Technology. Todos os direitos reservados.</p>
       <p class="mono hex">{brand.hexSide}</p>
     </div>
   </div>

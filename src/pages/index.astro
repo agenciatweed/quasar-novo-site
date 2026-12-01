@@ -28,7 +28,7 @@ const pillarsHome = [
   },
 ];
 ---
-<Base title="Quasar Technology · Cibersegurança e ciência aplicada para a era da IA" description="Consultoria estratégica e serviços gerenciados de cibersegurança: IA aplicada à defesa, segurança de modelos de IA, prontidão pós-quântica e arquiteturas resilientes em 6 camadas, com a AMSi Networks.">
+<Base title="Quasar Technology · Cibersegurança e ciência aplicada para a era da IA" description="Consultoria estratégica e serviços gerenciados de cibersegurança: IA aplicada à defesa, segurança de modelos de IA, prontidão pós-quântica e arquiteturas resilientes em 6 camadas.">
 
   <!-- ============ HERO ============ -->
   <section class="hero hud hud--frame" aria-labelledby="hero-t">
@@ -80,7 +80,7 @@ const pillarsHome = [
         <img src="/team/jorge-muzy.png" alt="" width="56" height="56" loading="lazy" />
         {isReady('andre-silva') ? <Art id="andre-silva" alt="" class="av-pic" /> : <span class="av-mono" aria-hidden="true">AS</span>}
       </div>
-      <p><small>Fundadores</small><strong>Jorge Muzy · André Silva</strong></p>
+      <p><small>Liderança</small><strong>Jorge Muzy · André Silva</strong></p>
       <a href="/sobre/" class="link">Conheça a Quasar<Icon name="arrow-right" /></a>
     </div>
   </ArtSection>
@@ -152,7 +152,7 @@ const pillarsHome = [
     <div class="fx-glow fx-glow--cyan" style="left:-560px; bottom:-620px; --size:1100px"></div>
     <span class="fx-side fx-side--right">// metodologia proprietária · 6 camadas</span>
     <div class="wrap">
-      <SectionHead id="cam-t" title="Mapa de controles de cibersegurança" accent="em 6 camadas." lead="Profundidade técnica da governança corporativa até a proteção de dados e endpoints. A Quasar antecipa e desenha; a AMSi Networks sustenta os controles em cada camada. Selecione uma camada para ver o escopo e o impacto no negócio.">
+      <SectionHead id="cam-t" title="Mapa de controles de cibersegurança" accent="em 6 camadas." lead="Profundidade técnica da governança corporativa até a proteção de dados e endpoints. A Quasar antecipa, desenha e sustenta os controles em cada camada. Selecione uma camada para ver o escopo e o impacto no negócio.">
         <a href="/metodologia/" class="btn btn-ghost">Ver a metodologia completa<Icon name="arrow-right" /></a>
       </SectionHead>
       <div data-reveal><LayersExplorer id="camadas-home" /></div>
@@ -219,7 +219,7 @@ const pillarsHome = [
     <p class="lead art-lead" data-reveal style="--d:.08s">Com mais de 25 anos de trajetória e atuação executiva no Brasil, no Canadá e nos Estados Unidos, a liderança da Quasar atua diretamente junto a Conselhos, CEOs e Diretores Jurídicos na interseção entre riscos cibernéticos, governança de Inteligência Artificial e continuidade de negócios.</p>
     <div class="au-items" data-reveal style="--d:.14s">
       <div class="au-item"><span class="ico" style="--ico:48px"><Icon name="presentation" /></span><div><strong>Keynote Speaker</strong><p>Participação recorrente em grandes fóruns executivos, incluindo o AI Summit Brasil (Salvador e São Paulo).</p></div></div>
-      <div class="au-item"><span class="ico ico--violet" style="--ico:48px"><Icon name="globe" /></span><div><strong>Atuação transfronteiriça</strong><p>Operação estruturada entre o Rio de Janeiro e a América do Norte, trazendo padrões globais para empresas brasileiras.</p></div></div>
+      <div class="au-item"><span class="ico ico--violet" style="--ico:48px"><Icon name="globe" /></span><div><strong>Atuação transfronteiriça</strong><p>Operação estruturada entre São Paulo e a América do Norte, trazendo padrões globais para empresas brasileiras.</p></div></div>
     </div>
     <a href="/sobre/" class="btn btn-ghost au-btn" data-reveal>Conheça a liderança e a história<Icon name="arrow-right" /></a>
   </ArtSection>
@@ -245,7 +245,8 @@ const pillarsHome = [
       <a href="/raio-x/" class="btn btn-ghost"><Icon name="scan-eye" />Fazer o Raio-X</a>
     </div>
     <ul class="ct-direct" data-reveal style="--d:.16s">
-      {contacts.people.map((p) => <li><a href={`mailto:${p.email}`}><Icon name="mail" size={17} /><span><small>{p.name}</small>{p.email}</span></a></li>)}
+      <li><a href={`mailto:${contacts.email}`}><Icon name="mail" size={17} /><span><small>E-mail</small>{contacts.email}</span></a></li>
+      <li><a href={contacts.phoneHref}><Icon name="phone" size={17} /><span><small>Telefone</small>{contacts.phone}</span></a></li>
     </ul>
     <ul class="ct-facts" slot="aside" data-reveal style="--d:.2s">
       <li><span class="num">60</span><span>minutos com a diretoria ou o comitê de riscos</span></li>

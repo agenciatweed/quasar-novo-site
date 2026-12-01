@@ -12,10 +12,10 @@ sources:
   - label: "NIST — Cybersecurity Framework 2.0 (função Govern)"
     url: "https://www.nist.gov/cyberframework"
   - label: "ISO/IEC 27001:2022 — Sistemas de gestão de segurança da informação"
-  - label: "Mapa de controles de cibersegurança em 6 camadas — AMSi Networks"
+  - label: "Modelo de defesa em 6 camadas — Quasar Technology"
 ---
 
-A série **“De fora para dentro”** percorre, um episódio por vez, as seis camadas do mapa de controles que a Quasar usa com a AMSi Networks. Começamos pela camada que não tem cabo nem servidor, mas que define todas as outras: governança, risco e compliance.
+A série **“De fora para dentro”** percorre, um episódio por vez, as seis camadas do modelo de controles da Quasar. Começamos pela camada que não tem cabo nem servidor, mas que define todas as outras: governança, risco e compliance.
 
 ## O que esta camada protege
 

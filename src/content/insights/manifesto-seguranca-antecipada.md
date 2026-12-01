@@ -8,7 +8,7 @@ cover: home-ideia
 boardQuestion: "A nossa segurança é desenhada para reagir ao último incidente — ou para antecipar o próximo?"
 sources:
   - label: "Guia de marca e estratégia de conteúdo Quasar Technology"
-review: "Validar o texto do manifesto com os fundadores antes de publicar."
+review: "Validar o texto do manifesto com a liderança antes de publicar."
 ---
 
 Durante muito tempo, segurança da informação foi contada em linguagem de guerra: ameaças invisíveis, ataques inevitáveis, colapso iminente. Essa linguagem vende medo, mas não ajuda ninguém a decidir. Afasta o conselho, cansa o diretor financeiro e transforma investimento em reação.
@@ -37,7 +37,7 @@ Pesquisa só tem valor quando vira controle funcionando. Transformamos conhecime
 
 ## 6. Estratégia com execução
 
-Diagnóstico sem execução vira relatório na gaveta. Com a AMSi Networks, cada recomendação tem caminho para se tornar proteção concreta, em cada uma das seis camadas da empresa.
+Diagnóstico sem execução vira relatório na gaveta. Da consultoria aos serviços gerenciados, cada recomendação da Quasar tem caminho para se tornar proteção concreta, em cada uma das seis camadas da empresa.
 
 ## 7. Sigilo como regra
 
@@ -52,4 +52,4 @@ Nenhum cliente citado sem autorização por escrito. Nenhuma vulnerabilidade de 
 
 **Segurança antecipada. Decisão no topo.**
 
-**Próximo passo:** conheça a Quasar e os fundadores na página Sobre, ou comece pelo Diagnóstico Executivo — 60 minutos com a diretoria, 6 camadas avaliadas e 3 prioridades para agir.
+**Próximo passo:** conheça a Quasar e a sua liderança na página Sobre, ou comece pelo Diagnóstico Executivo — 60 minutos com a diretoria, 6 camadas avaliadas e 3 prioridades para agir.

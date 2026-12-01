@@ -61,7 +61,7 @@ E o relógio regulatório também corre: no Brasil, o regulamento da ANPD sobre 
 
 ## O fim da série — e o começo do trabalho
 
-As seis camadas não são um cardápio: são um sistema. Uma falha de governança deixa a rede sem segmentação; uma identidade sem controle anula a segmentação; um backup sem isolamento anula todo o resto. Por isso a Quasar avalia as seis juntas, de fora para dentro, e a AMSi Networks sustenta os controles em cada uma delas.
+As seis camadas não são um cardápio: são um sistema. Uma falha de governança deixa a rede sem segmentação; uma identidade sem controle anula a segmentação; um backup sem isolamento anula todo o resto. Por isso a Quasar avalia as seis juntas, de fora para dentro, e sustenta os controles em cada uma delas.
 
 ## O impacto para o negócio
 

@@ -6,12 +6,12 @@ import Art from '../components/Art.astro';
 import Icon from '../components/Icon.astro';
 import SectionHead from '../components/SectionHead.astro';
 import CtaBand from '../components/CtaBand.astro';
-import { brand, contacts, differentials } from '../data/site';
+import { brand, differentials } from '../data/site';
 import { isReady } from '../data/images';
 
 const leaders = [
   {
-    name: 'Jorge Muzy', role: 'Fundador e porta-voz', email: contacts.people[0].email, photo: '/team/jorge-muzy.png',
+    name: 'Jorge Muzy', role: 'Fundador e porta-voz', photo: '/team/jorge-muzy.png',
     bio: [
       'Mais de 40 anos de carreira corporativa, como CEO e em posições C-level em empresas como Icon Aviation, EMS, Amil e Ibmec. Na última década, dedica-se à aplicação corporativa e à governança da IA generativa.',
       'Chairman do Instituto Valor, fundador e CEO da AINEWS e idealizador do AI Summit Brasil. Autor do livro “Além dos Algoritmos” e de centenas de publicações sobre tecnologia, inovação e Inteligência Artificial.',
@@ -19,7 +19,7 @@ const leaders = [
     tags: ['Governança de IA', 'Estratégia C-level', 'AI Summit Brasil'],
   },
   {
-    name: 'André Machado da Silva', role: 'Fundador e porta-voz', email: contacts.people[1].email, photo: null,
+    name: 'André Machado da Silva', role: 'Management', photo: null,
     bio: [
       'Consultor internacional de segurança cibernética e especialista em riscos cibernéticos. Mestre em Ciências Administrativas com especialização em Segurança da Computação (Canadá) e Engenheiro Eletrônico (Brasil).',
       'Keynote Speaker no AI Summit Brasil (Salvador e São Paulo). Conecta boas práticas internacionais de governança de IA, frameworks globais e resiliência operacional às empresas brasileiras.',
@@ -36,7 +36,7 @@ const commitments = [
   ['scale', 'LGPD desde o início', 'Consentimento claro e descadastro em toda comunicação.'],
 ];
 ---
-<Base title="Sobre a Quasar" description="Consultoria de cibersegurança e inovação científica aplicada, fundada por Jorge Muzy e André Silva, com atuação no Brasil, no Canadá e nos Estados Unidos e execução em parceria com a AMSi Networks.">
+<Base title="Sobre a Quasar" description="Consultoria de cibersegurança e inovação científica aplicada, fundada por Jorge Muzy, com atuação no Brasil, no Canadá e nos Estados Unidos.">
   <PageHero img="sobre-hero" title="Ciência aplicada à segurança" accent="da era da IA." lead="Consultoria de cibersegurança e inovação científica aplicada. Protegemos dados, sistemas, algoritmos e decisões críticas — antecipando ameaças em vez de reagir a elas." crumbs={[{ label: 'Sobre a Quasar' }]} side="// posicionamento institucional">
     <a href="#lideranca" class="btn btn-primary">Conheça a liderança<Icon name="arrow-right" /></a>
     <a href="/diagnostico-executivo/" class="btn btn-ghost">Fale com um especialista</a>
@@ -80,7 +80,7 @@ const commitments = [
   <section class="section" id="lideranca">
     <span class="fx-side fx-side--left">// liderança executiva</span>
     <div class="wrap">
-      <SectionHead title="Liderança" accent="executiva." lead="Os fundadores são também os porta-vozes da Quasar: falam diretamente com conselhos, CEOs, CFOs e diretores jurídicos." />
+      <SectionHead title="Liderança" accent="executiva." lead="A liderança da Quasar fala diretamente com conselhos, CEOs, CFOs e diretores jurídicos." />
       <div class="leaders">
         {leaders.map((l, i) => (
           <article class="leader card" data-reveal style={`--d:${i * 0.08}s`}>
@@ -92,7 +92,6 @@ const commitments = [
               <h3 class="leader-name">{l.name}</h3>
               {l.bio.map((b) => <p class="leader-bio">{b}</p>)}
               <ul class="leader-tags">{l.tags.map((t) => <li class="chip">{t}</li>)}</ul>
-              <a href={`mailto:${l.email}`} class="link"><Icon name="mail" />{l.email}</a>
             </div>
           </article>
         ))}
@@ -106,7 +105,7 @@ const commitments = [
     <div class="pres" data-reveal style="--d:.12s">
       <div class="pres-item">
         <span class="ico" style="--ico:48px"><Icon name="map-pin" /></span>
-        <div><p class="pres-k">Operação Brasil</p><p class="pres-t">Rio de Janeiro & atendimento nacional</p><p>Atuação consultiva e operacional dedicada ao mercado corporativo brasileiro, com domínio das exigências da LGPD/ANPD, do Banco Central (CMN 4.893 / 5.274 e BCB 85 / 538) e das normas ISO.</p></div>
+        <div><p class="pres-k">Operação Brasil</p><p class="pres-t">São Paulo & atendimento nacional</p><p>Atuação consultiva e operacional dedicada ao mercado corporativo brasileiro, com domínio das exigências da LGPD/ANPD, do Banco Central (CMN 4.893 / 5.274 e BCB 85 / 538) e das normas ISO.</p></div>
       </div>
       <div class="pres-item">
         <span class="ico ico--violet" style="--ico:48px"><Icon name="globe" /></span>
@@ -116,13 +115,13 @@ const commitments = [
   </ArtSection>
 
   <section class="section section--line">
-    <div class="wrap amsi">
+    <div class="wrap layers6">
       <div data-reveal>
-        <h2 class="h2">Quasar + AMSi: <span class="grad">antecipação e execução.</span></h2>
-        <p class="lead">O mapa de 6 camadas da AMSi Networks é a base de execução da Quasar. Nós antecipamos as ameaças e desenhamos a proteção; a AMSi sustenta os controles em cada camada — da governança à operação 24x7.</p>
-        <a href="/metodologia/" class="btn btn-ghost amsi-btn">Ver o modelo de 6 camadas<Icon name="arrow-right" /></a>
+        <h2 class="h2">Antecipação e execução <span class="grad">no mesmo modelo.</span></h2>
+        <p class="lead">O modelo de 6 camadas é a base de trabalho da Quasar. Antecipamos as ameaças, desenhamos a proteção e sustentamos os controles em cada camada — da governança à operação 24x7.</p>
+        <a href="/metodologia/" class="btn btn-ghost layers-btn">Ver o modelo de 6 camadas<Icon name="arrow-right" /></a>
       </div>
-      <ol class="amsi-stack" data-reveal style="--d:.08s">
+      <ol class="layers-stack" data-reveal style="--d:.08s">
         {['Governança, Risco e Compliance', 'Perímetro e Arquitetura de Rede', 'Acesso, Identidades e Aplicações', 'Dispositivos, Endpoints e Dados', 'Gestão de Vulnerabilidades e Exposição', 'Operações de Segurança e Resiliência'].map((t, i) => (
           <li style={`--i:${i}`}><span class="mono">{String(i + 1).padStart(2, '0')}</span>{t}</li>
         ))}
@@ -180,12 +179,12 @@ const commitments = [
   .pres-k { color: var(--cyan-hi); font-weight: 600; font-size: 0.82rem; }
   .pres-t { color: #fff; font-family: var(--font-display); font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; margin: 4px 0 8px; }
   .pres-item p:last-child { color: var(--text-3); font-size: 0.93rem; }
-  .amsi { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(40px, 6vw, 96px); align-items: center; }
-  .amsi .lead { margin-top: 22px; }
-  .amsi-btn { margin-top: 32px; }
-  .amsi-stack { list-style: none; display: grid; gap: 8px; }
-  .amsi-stack li { display: flex; align-items: center; gap: 16px; padding: 16px 20px; border-radius: 12px; border: 1px solid var(--line); background: linear-gradient(90deg, rgb(0 163 214 / calc(0.04 + var(--i) * 0.03)), rgb(124 92 255 / calc(0.02 + var(--i) * 0.025))); color: #fff; font-weight: 600; margin-left: calc(var(--i) * 14px); }
-  .amsi-stack .mono { color: var(--cyan-hi); font-size: 0.7rem; }
+  .layers6 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(40px, 6vw, 96px); align-items: center; }
+  .layers6 .lead { margin-top: 22px; }
+  .layers-btn { margin-top: 32px; }
+  .layers-stack { list-style: none; display: grid; gap: 8px; }
+  .layers-stack li { display: flex; align-items: center; gap: 16px; padding: 16px 20px; border-radius: 12px; border: 1px solid var(--line); background: linear-gradient(90deg, rgb(0 163 214 / calc(0.04 + var(--i) * 0.03)), rgb(124 92 255 / calc(0.02 + var(--i) * 0.025))); color: #fff; font-weight: 600; margin-left: calc(var(--i) * 14px); }
+  .layers-stack .mono { color: var(--cyan-hi); font-size: 0.7rem; }
   .comm { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .comm-item { display: flex; gap: 18px; padding: 26px; }
   .comm-item h3 { font-size: 1.12rem; letter-spacing: -0.02em; }
@@ -195,6 +194,6 @@ const commitments = [
   .eco p { color: var(--text-3); }
   .eco strong { color: #fff; }
   @media (max-width: 1000px) { .diff { grid-template-columns: 1fr 1fr; } .diff-item:nth-child(3) { padding-left: 0; border-left: 0; } .comm { grid-template-columns: 1fr 1fr; } }
-  @media (max-width: 860px) { .pos, .amsi, .leader { grid-template-columns: 1fr; } .mvv { grid-template-columns: 1fr; } .leader-photo { max-width: 360px; } .amsi-stack li { margin-left: 0; } .eco { flex-direction: column; align-items: flex-start; } }
+  @media (max-width: 860px) { .pos, .layers6, .leader { grid-template-columns: 1fr; } .mvv { grid-template-columns: 1fr; } .leader-photo { max-width: 360px; } .layers-stack li { margin-left: 0; } .eco { flex-direction: column; align-items: flex-start; } }
   @media (max-width: 600px) { .diff, .comm { grid-template-columns: 1fr; } .diff-item, .diff-item + .diff-item { padding-left: 0; border-left: 0; } }
 </style>

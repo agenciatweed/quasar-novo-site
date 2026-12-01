@@ -8,17 +8,17 @@ export const brand = {
   signature: 'Segurança antecipada. Decisão no topo.',
   complement: 'Segurança para a era da IA e da computação quântica — decidida no conselho, não só na TI.',
   mother:
-    'A Quasar une ciência aplicada, IA e criptografia de nova geração para antecipar ameaças. Com a AMSi Networks, transforma isso em proteção concreta em cada camada da empresa, explicada na língua de quem decide.',
+    'A Quasar une ciência aplicada, IA e criptografia de nova geração para antecipar ameaças. Transforma isso em proteção concreta em cada camada da empresa, explicada na língua de quem decide.',
   mission: 'Converter ciência aplicada em segurança que antecipa ameaças e sustenta decisões críticas.',
   hexSide: '0x51 0x55 0x41 0x53 0x41 0x52 · ML-KEM-768 · AES-256-GCM',
   statusSide: '// quasar-sec · status: antecipando',
 };
 
 export const contacts = {
-  people: [
-    { name: 'Jorge Muzy', email: 'muzy@quasar.ia.br' },
-    { name: 'André Silva', email: 'andre@quasar.ia.br' },
-  ],
+  email: 'contato@quasar.ia.br',
+  phone: '+55 (11) 99910-1000',
+  phoneHref: 'tel:+5511999101000',
+  city: 'São Paulo · SP',
   linkedin: 'https://www.linkedin.com/company/quasar-ia',
   instagram: 'https://www.instagram.com/quasar.ia.br',
   site: 'https://quasar.ia.br',
@@ -337,7 +337,7 @@ export const services: Service[] = [
 export const servicesBy = (cat: CatKey) => services.filter((s) => s.cat === cat);
 export const serviceHref = (s: Pick<Service, 'cat' | 'slug'>) => `/${s.cat}/${s.slug}/`;
 
-// Mapa de 6 camadas — base de execução com a AMSi Networks
+// Modelo de defesa em 6 camadas da Quasar
 export const layers = [
   {
     id: 1, num: '01', icon: 'landmark',
@@ -408,7 +408,7 @@ export const solutions = [
   },
   {
     title: 'Arquiteturas resilientes',
-    text: 'A defesa organizada em 6 camadas, da governança à operação 24x7, com execução da AMSi Networks.',
+    text: 'A defesa organizada em 6 camadas, da governança à operação 24x7, com execução da Quasar.',
     icon: 'layers', href: '/metodologia/', img: 'sol-arquiteturas',
   },
   {
@@ -428,8 +428,8 @@ export const pillars = [
   { key: 'p1', code: 'P1', name: 'IA no ataque e na defesa', short: 'IA no ataque e na defesa', desc: 'Deepfakes de executivos, fraudes com IA, segurança de modelos e uso de IA generativa.', icon: 'bot' },
   { key: 'p2', code: 'P2', name: 'Pós-quântico sem mistério', short: 'Pós-quântico', desc: '“Colher agora, decifrar depois”, inventário de criptografia, padrões pós-quânticos e migração.', icon: 'atom' },
   { key: 'p3', code: 'P3', name: 'Ciber no conselho', short: 'Ciber no conselho', desc: 'Governança, risco, resposta a incidentes, LGPD, Banco Central e seguro cibernético.', icon: 'landmark' },
-  { key: 'p4', code: 'P4', name: 'As 6 camadas na prática', short: '6 camadas', desc: 'O mapa de controles com a AMSi, execução e prioridades — camada por camada.', icon: 'layers' },
-  { key: 'p5', code: 'P5', name: 'Ciência aplicada e bastidor', short: 'Ciência e bastidor', desc: 'Fundadores, pesquisa, metodologia e aprendizados de campo.', icon: 'orbit' },
+  { key: 'p4', code: 'P4', name: 'As 6 camadas na prática', short: '6 camadas', desc: 'O modelo de controles da Quasar, execução e prioridades — camada por camada.', icon: 'layers' },
+  { key: 'p5', code: 'P5', name: 'Ciência aplicada e bastidor', short: 'Ciência e bastidor', desc: 'Liderança, pesquisa, metodologia e aprendizados de campo.', icon: 'orbit' },
 ] as const;
 export type PillarKey = (typeof pillars)[number]['key'];
 export const pillarBy = (k: string) => pillars.find((p) => p.key === k)!;
@@ -446,6 +446,6 @@ export const heroStats = [
 export const differentials = [
   { title: 'IA na defesa', text: 'Antecipar, detectar e responder em tempo real.', icon: 'bot' },
   { title: 'Prontidão pós-quântica', text: 'Proteger hoje os dados que precisam continuar secretos amanhã.', icon: 'atom' },
-  { title: 'Visão integrada das 6 camadas', text: 'Da governança à operação 24x7, com execução da AMSi Networks.', icon: 'layers' },
+  { title: 'Visão integrada das 6 camadas', text: 'Da governança à operação 24x7, com execução da Quasar.', icon: 'layers' },
   { title: 'Linguagem de conselho', text: 'Risco, impacto, prioridade e prazo — sem sigla sem tradução.', icon: 'landmark' },
 ];

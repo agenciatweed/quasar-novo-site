@@ -12,7 +12,7 @@ sources:
   - label: "NIST — Cybersecurity Framework 2.0"
     url: "https://www.nist.gov/cyberframework"
   - label: "ISO/IEC 27001:2022 — Sistemas de gestão de segurança da informação"
-  - label: "Mapa de controles de cibersegurança em 6 camadas — AMSi Networks"
+  - label: "Modelo de defesa em 6 camadas — Quasar Technology"
 ---
 
 Quando uma empresa sofre um susto — um vírus, um vazamento, uma notícia de ataque a um concorrente —, a reação mais comum é comprar uma ferramenta. Depois de alguns anos, o resultado é um mosaico de soluções que não conversam entre si, um orçamento difícil de justificar e uma pergunta sem resposta: estamos mais protegidos?
@@ -27,7 +27,7 @@ Nenhum controle isolado é suficiente. Senhas vazam, pessoas clicam, sistemas t�
 
 ## As 6 camadas, de fora para dentro
 
-O mapa usado pela Quasar, com a execução da AMSi Networks, organiza a proteção em seis camadas:
+O modelo usado pela Quasar organiza a proteção em seis camadas:
 
 1. **Governança, Risco e Compliance.** Políticas, conformidade, treinamento e matriz de riscos. É a camada que dá direção a todas as outras — e a que conversa com o conselho.
 2. **Perímetro e Arquitetura de Rede.** Segmentação, controle de borda e acesso remoto seguro. Define por onde é possível entrar e até onde um invasor consegue andar.
@@ -50,7 +50,7 @@ O mapa usado pela Quasar, com a execução da AMSi Networks, organiza a proteç�
 
 ## Quem antecipa e quem sustenta
 
-No modelo, a Quasar antecipa ameaças, faz o diagnóstico e desenha as prioridades — inclusive diante da IA e do horizonte quântico. A AMSi Networks sustenta os controles em cada camada, no dia a dia. A diretoria recebe a leitura consolidada, em linguagem de risco, impacto, prioridade e prazo.
+No modelo, a Quasar antecipa ameaças, faz o diagnóstico e desenha as prioridades — inclusive diante da IA e do horizonte quântico. Os serviços gerenciados da Quasar sustentam os controles em cada camada, no dia a dia. A diretoria recebe a leitura consolidada, em linguagem de risco, impacto, prioridade e prazo.
 
 ## A série “De fora para dentro”
 

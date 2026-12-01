@@ -9,7 +9,7 @@ boardQuestion: "Em qual destas sete dimensões a nossa empresa teria a nota mais
 sources:
   - label: "NIST — Cybersecurity Framework 2.0"
     url: "https://www.nist.gov/cyberframework"
-  - label: "Mapa de controles de cibersegurança em 6 camadas — AMSi Networks"
+  - label: "Modelo de defesa em 6 camadas — Quasar Technology"
 ---
 
 O Raio-X Quasar é uma autoavaliação on-line de **21 perguntas**, organizadas em **sete dimensões**. Ele não substitui uma avaliação técnica — e não pretende. Seu papel é outro: dar à liderança, em poucos minutos, um primeiro retrato de onde a empresa está mais exposta, na mesma linguagem que usamos com conselhos e diretorias.

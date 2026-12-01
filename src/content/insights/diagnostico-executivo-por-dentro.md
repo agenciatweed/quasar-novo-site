@@ -7,7 +7,7 @@ order: 62
 cover: home-contato
 boardQuestion: "Se tivéssemos uma hora com especialistas, saberíamos dizer quais são as três prioridades de segurança da empresa?"
 sources:
-  - label: "Mapa de controles de cibersegurança em 6 camadas — AMSi Networks"
+  - label: "Modelo de defesa em 6 camadas — Quasar Technology"
 review: "Confirmar com a equipe comercial o formato e os prazos do Diagnóstico Executivo antes de publicar."
 ---
 
@@ -15,7 +15,7 @@ review: "Confirmar com a equipe comercial o formato e os prazos do Diagnóstico 
 
 ## Antes da sessão
 
-**Contato.** A empresa envia o formulário ou escreve para um dos fundadores. Respondemos em até um dia útil.
+**Contato.** A empresa envia o formulário ou escreve para contato@quasar.ia.br. Um de nossos consultores responde em até um dia útil.
 
 **Qualificação.** Entendemos o contexto: porte, setor, exposição regulatória (LGPD, normas do Banco Central, exigências de clientes), incidentes recentes e as preocupações da diretoria. Se a empresa já respondeu ao Raio-X Quasar, o resultado ajuda a preparar a conversa.
 
@@ -23,7 +23,7 @@ Não pedimos acesso a sistemas, senhas ou documentos técnicos. O diagnóstico �
 
 ## Os 60 minutos
 
-**Quem participa.** Idealmente, alguém da diretoria executiva (CEO, CFO ou COO), o responsável por tecnologia ou segurança e, quando houver, um representante do comitê de riscos ou de compliance. A sessão é conduzida pela Quasar com a AMSi Networks.
+**Quem participa.** Idealmente, alguém da diretoria executiva (CEO, CFO ou COO), o responsável por tecnologia ou segurança e, quando houver, um representante do comitê de riscos ou de compliance. A sessão é conduzida por consultores da Quasar.
 
 **O roteiro.** Percorremos as seis camadas do mapa, de fora para dentro:
 

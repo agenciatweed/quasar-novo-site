@@ -54,7 +54,7 @@ export const slots: Record<string, Slot> = {
   'sol-diagnostico': { kind: 'card', alt: 'Diretoria reunida para o Diagnóstico Executivo' },
   // Sobre
   'sobre-hero': { kind: 'art', mobile: true, alt: 'Sede corporativa envidraçada ao anoitecer' },
-  'sobre-presenca': { kind: 'art', mobile: true, alt: 'Rio de Janeiro e Vancouver conectados por trilhas de luz' },
+  'sobre-presenca': { kind: 'art', mobile: true, alt: 'Brasil e América do Norte conectados por trilhas de luz' },
   'andre-silva': { kind: 'photo', alt: 'André Machado da Silva' },
   // Páginas de categoria
   'cat-consultoria': { kind: 'art', mobile: true, alt: 'Consultores e diretoria em sessão de estratégia' },

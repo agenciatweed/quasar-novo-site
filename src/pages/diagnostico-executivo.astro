@@ -6,9 +6,9 @@ import SectionHead from '../components/SectionHead.astro';
 import { contacts } from '../data/site';
 
 const steps = [
-  ['send', 'Contato', 'Você envia o formulário ou escreve para um dos fundadores. Respondemos em até 1 dia útil.'],
+  ['send', 'Contato', 'Você envia o formulário ou escreve para contato@quasar.ia.br. Um de nossos consultores responde em até 1 dia útil.'],
   ['user-check', 'Qualificação', 'Entendemos o contexto da empresa — porte, setor e exposição regulatória — para preparar a sessão.'],
-  ['presentation', 'Sessão de 60 minutos', 'Conversa estruturada com a diretoria ou o comitê de riscos, conduzida pela Quasar com a AMSi Networks.'],
+  ['presentation', 'Sessão de 60 minutos', 'Conversa estruturada com a diretoria ou o comitê de riscos, conduzida por consultores da Quasar.'],
   ['layers', 'Mapa por camada', 'Você recebe a leitura das 6 camadas e as 3 prioridades para agir, com dono e prazo sugeridos.'],
   ['route', 'Próximos passos', 'Se fizer sentido, propomos o caminho: diagnóstico aprofundado, projeto e, quando necessário, serviço gerenciado.'],
 ];
@@ -59,13 +59,15 @@ const faq = [
     <div class="wrap book">
       <div class="book-side" data-reveal>
         <h2 class="h2">Agende o seu <span class="grad">Diagnóstico.</span></h2>
-        <p class="lead">Conte um pouco sobre a sua empresa. Um dos fundadores responde em até 1 dia útil para combinar o melhor horário.</p>
+        <p class="lead">Conte um pouco sobre a sua empresa. Um de nossos consultores responde em até 1 dia útil para combinar o melhor horário.</p>
         <ul class="who">
           {personas.map(([ic, t, d]) => <li><Icon name={ic} size={20} /><span><strong>{t}</strong>{d}</span></li>)}
         </ul>
         <div class="direct card">
           <p class="direct-t">Prefere falar direto?</p>
-          {contacts.people.map((p) => <a href={`mailto:${p.email}`}><Icon name="mail" size={17} /><span><small>{p.name}</small>{p.email}</span></a>)}
+          <a href={`mailto:${contacts.email}`}><Icon name="mail" size={17} /><span><small>E-mail</small>{contacts.email}</span></a>
+          <a href={contacts.phoneHref}><Icon name="phone" size={17} /><span><small>Telefone</small>{contacts.phone}</span></a>
+          <p class="direct-city"><Icon name="map-pin" size={17} /><span><small>Endereço</small>{contacts.city}</span></p>
           <div class="direct-soc">
             <a href={contacts.linkedin} target="_blank" rel="noopener"><Icon name="linkedin" size={16} />LinkedIn</a>
             <a href={contacts.instagram} target="_blank" rel="noopener"><Icon name="instagram" size={17} />Instagram</a>
@@ -102,7 +104,7 @@ const faq = [
           <label class="check span-2"><input type="checkbox" name="consent" required /><span>Autorizo a Quasar a usar estes dados para responder a esta solicitação, conforme a LGPD. Não compartilhamos seus dados com terceiros.</span></label>
         </div>
         <button type="submit" class="btn btn-primary btn-block">Solicitar Diagnóstico Executivo<Icon name="arrow-right" /></button>
-        <p class="form-ok" role="status" hidden><Icon name="circle-check" size={20} />Solicitação registrada. Um dos fundadores entra em contato em até 1 dia útil para confirmar o horário.</p>
+        <p class="form-ok" role="status" hidden><Icon name="circle-check" size={20} />Solicitação registrada. Um de nossos consultores entra em contato em até 1 dia útil para confirmar o horário.</p>
         <p class="form-err" role="alert" hidden>Preencha os campos obrigatórios e aceite o termo para continuar.</p>
       </form>
     </div>
@@ -140,8 +142,8 @@ const faq = [
   .who strong { display: block; color: #fff; font-weight: 600; }
   .direct { margin-top: 34px; padding: 24px; display: grid; gap: 14px; }
   .direct-t { font-family: var(--font-display); font-weight: 800; color: #fff; font-size: 1.1rem; }
-  .direct > a { display: flex; align-items: center; gap: 12px; color: #fff; font-weight: 500; }
-  .direct > a :global(svg) { color: var(--cyan-hi); }
+  .direct > a, .direct-city { display: flex; align-items: center; gap: 12px; color: #fff; font-weight: 500; }
+  .direct > a :global(svg), .direct-city :global(svg) { color: var(--cyan-hi); flex: none; }
   .direct small { display: block; color: var(--text-4); font-size: 0.75rem; font-weight: 400; }
   .direct-soc { display: flex; gap: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
   .direct-soc a { display: inline-flex; align-items: center; gap: 8px; color: var(--text-3); font-size: 0.9rem; }
