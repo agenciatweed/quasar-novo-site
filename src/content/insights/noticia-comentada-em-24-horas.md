@@ -61,4 +61,4 @@ No mesmo ano, o Conselho Monetário Nacional e o Banco Central publicaram atuali
 
 Usar incidentes alheios como exercício é a forma mais barata de aprender. A diretoria que pergunta “isso poderia acontecer aqui?” toda vez que um caso relevante vira notícia constrói, ao longo do tempo, uma cultura de antecipação.
 
-**Próximo passo:** escolha o incidente mais comentado do seu setor nos últimos meses e passe-o pelas cinco perguntas na próxima reunião de diretoria. A newsletter Ciber no Conselho traz esse exercício todo mês.
+**Próximo passo:** escolha o incidente mais comentado do seu setor nos últimos meses e passe-o pelas cinco perguntas na próxima reunião de diretoria. A newsletter Fique por Dentro traz esse exercício todo mês.

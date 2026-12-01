@@ -9,12 +9,18 @@ import LayersExplorer from '../components/LayersExplorer.astro';
 import CtaBand from '../components/CtaBand.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import NewsletterForm from '../components/NewsletterForm.astro';
+import WhatsApp from '../components/WhatsApp.astro';
 import { brand, categories, contacts, fronts, heroStats, pillars, services, serviceHref, solutions } from '../data/site';
 import { articles } from '../data/articles';
 import { isReady } from '../data/images';
 
 const featured = (articles.filter((a) => a.featured).length >= 3 ? articles.filter((a) => a.featured) : articles).slice(0, 3);
 const frontServices = fronts.map((slug) => services.find((s) => s.slug === slug)!);
+const management = [
+  { id: 'lider-muzy', name: 'Muzy Jorge, MSc.', role: 'Fundador · CEO', photo: '/team/jorge-muzy.jpg', slot: null, mono: 'MJ' },
+  { id: 'lider-andre', name: 'André Machado da Silva', role: 'CTO', photo: null, slot: 'andre-silva', mono: 'AS' },
+  { id: 'lider-gladys', name: 'Gladys', role: 'CRO', photo: null, slot: 'gladys', mono: 'G' },
+];
 const pillarsHome = [
   {
     n: '01', cat: 'consultoria' as const, tag: 'Estratégia & Conformidade', icon: 'compass',
@@ -36,7 +42,6 @@ const pillarsHome = [
     <div class="fx-grid" style="--gx:72%; --gy:28%"></div>
     <div class="fx-glow fx-glow--cyan" style="left:-520px; top:-560px; --size:1200px"></div>
     <div class="fx-glow fx-glow--violet" style="right:-420px; bottom:-560px; --size:1100px"></div>
-    <span class="fx-side fx-side--left">{brand.statusSide}</span>
     <span class="fx-side fx-side--right">{brand.hexSide}</span>
     <DataFlow class="hero-flow" />
     <div class="wrap hero-in">
@@ -49,9 +54,9 @@ const pillarsHome = [
           <a href="#camadas-home" class="btn btn-ghost"><Icon name="layers" />Explorar modelo de defesa</a>
         </div>
       </div>
-      <aside class="hero-card card hud" style="--hud-size:14px; --hud-alpha:.6">
+      <aside class="hero-card card hud" style="--hud-size:14px; --hud-alpha:.6; --hud-inset:0">
         <span class="ico" style="--ico:46px"><Icon name="landmark" /></span>
-        <p class="hero-card-t">Governança para o Conselho & C-Level</p>
+        <p class="hero-card-t">Governança para a liderança</p>
         <p class="hero-card-p">Mitigação de risco regulatório, responsabilidade fiduciária e continuidade operacional.</p>
       </aside>
     </div>
@@ -67,7 +72,7 @@ const pillarsHome = [
 
   <!-- ============ 01 · QUEM SOMOS ============ -->
   <ArtSection img="home-quem-somos" id="quem-somos" side="// 01 · quem somos" labelledby="qs-t">
-    <h2 id="qs-t" class="h1" data-reveal>Ciência aplicada à segurança <span class="grad">da era da IA.</span></h2>
+    <h2 id="qs-t" class="h1" data-reveal>Ciência aplicada à segurança <span class="grad">na era da IA.</span></h2>
     <p class="lead art-lead" data-reveal style="--d:.08s">Consultoria de cibersegurança e inovação científica aplicada. Protegemos dados, sistemas, algoritmos e decisões críticas — antecipando ameaças em vez de reagir a elas.</p>
     <ul class="seals" data-reveal style="--d:.14s">
       <li><Icon name="bot" size={17} />IA aplicada à defesa</li>
@@ -75,16 +80,26 @@ const pillarsHome = [
       <li><Icon name="atom" size={17} />Criptografia pós-quântica</li>
       <li><Icon name="layers" size={17} />Arquiteturas resilientes</li>
     </ul>
-    <div class="founders" data-reveal style="--d:.2s">
-      <div class="avatars">
-        <img src="/team/jorge-muzy-avatar.jpg" alt="" width="56" height="56" loading="lazy" />
-        {isReady('andre-silva') ? <Art id="andre-silva" alt="" class="av-pic" /> : <span class="av-mono" aria-hidden="true">AS</span>}
-        {isReady('gladys') ? <Art id="gladys" alt="" class="av-pic" /> : <span class="av-mono" aria-hidden="true">G</span>}
-      </div>
-      <p><small>Management</small><strong>Jorge Muzy · André Silva · Gladys</strong></p>
-      <a href="/sobre/" class="link">Conheça a Quasar<Icon name="arrow-right" /></a>
-    </div>
   </ArtSection>
+
+  <!-- ============ FAIXA CLARA · marca colorida + AI Summit ============ -->
+  <section class="brandband" aria-label="Quasar Technology">
+    <div class="wrap bb-in">
+      <img src="/brand/quasar-logo-dark.svg" alt="Quasar Technology" class="bb-logo" width="420" height="155" loading="lazy" data-reveal />
+      <div class="bb-txt" data-reveal style="--d:.08s">
+        <p class="bb-lead">{brand.mother}</p>
+        <a href="/sobre/" class="bb-link">Conheça a Quasar<Icon name="arrow-right" /></a>
+      </div>
+    </div>
+    <div class="wrap">
+      <a class="bb-sponsor" href="https://aisummit.ia.br/" target="_blank" rel="noopener" data-reveal style="--d:.14s">
+        <span class="bb-sp-k">Patrocinadora oficial</span>
+        <img src="/brand/ai-summit-2026-claro.webp" alt="AI Summit Brasil 2026" width="720" height="203" loading="lazy" />
+        <span class="bb-sp-t">A Quasar é patrocinadora oficial do <strong>AI Summit Brasil</strong>, um dos principais encontros sobre Inteligência Artificial do país.</span>
+        <span class="bb-sp-go">Acessar o portal<Icon name="arrow-up-right" size={16} /></span>
+      </a>
+    </div>
+  </section>
 
   <!-- ============ OS DOIS PILARES ============ -->
   <section class="section section--line pillars2" aria-labelledby="p2-t">
@@ -153,7 +168,7 @@ const pillarsHome = [
     <div class="fx-glow fx-glow--cyan" style="left:-560px; bottom:-620px; --size:1100px"></div>
     <span class="fx-side fx-side--right">// metodologia proprietária · 6 camadas</span>
     <div class="wrap">
-      <SectionHead id="cam-t" title="Mapa de controles de cibersegurança" accent="em 6 camadas." lead="Profundidade técnica da governança corporativa até a proteção de dados e endpoints. A Quasar antecipa, desenha e sustenta os controles em cada camada. Selecione uma camada para ver o escopo e o impacto no negócio.">
+      <SectionHead id="cam-t" title="Cyber Intelligence & Cibersegurança Estratégica" accent="em 6 camadas." lead="Profundidade técnica da governança corporativa até a proteção de dados e endpoints. A Quasar antecipa, desenha e sustenta os controles em cada camada. Selecione uma camada para ver o escopo e o impacto no negócio.">
         <a href="/metodologia/" class="btn btn-ghost">Ver a metodologia completa<Icon name="arrow-right" /></a>
       </SectionHead>
       <div data-reveal><LayersExplorer id="camadas-home" /></div>
@@ -227,7 +242,7 @@ const pillarsHome = [
 
   <!-- ============ 04 · NEWSLETTER ============ -->
   <ArtSection img="home-newsletter" side="// 04 · newsletter" labelledby="nl-t">
-    <h2 id="nl-t" class="display nl-t" data-reveal>Ciber no <span class="grad">Conselho</span></h2>
+    <h2 id="nl-t" class="display nl-t" data-reveal>Fique por <span class="grad">Dentro</span></h2>
     <p class="lead art-lead" data-reveal style="--d:.08s">O que mudou em IA, quântica e cibersegurança — e as perguntas que a sua liderança deveria fazer. Uma vez por mês.</p>
     <ul class="nl-items" data-reveal style="--d:.12s">
       <li><span class="mono">01</span>Radar Quasar em 5 pontos</li>
@@ -243,11 +258,11 @@ const pillarsHome = [
     <p class="lead art-lead" data-reveal style="--d:.08s">Em 60 minutos, mostramos onde estão as lacunas da sua empresa — inclusive diante da IA e da computação quântica.</p>
     <div class="ct-actions" data-reveal style="--d:.12s">
       <a href="/diagnostico-executivo/" class="btn btn-primary">Agendar Diagnóstico Executivo<Icon name="arrow-right" /></a>
-      <a href="/raio-x/" class="btn btn-ghost"><Icon name="scan-eye" />Fazer o Raio-X</a>
+      <a href="/diagnostico-executivo/" class="btn btn-ghost" data-contact><Icon name="message-square" />Enviar mensagem</a>
     </div>
     <ul class="ct-direct" data-reveal style="--d:.16s">
       <li><a href={`mailto:${contacts.email}`}><Icon name="mail" size={17} /><span><small>E-mail</small>{contacts.email}</span></a></li>
-      <li><a href={contacts.phoneHref}><Icon name="phone" size={17} /><span><small>Telefone</small>{contacts.phone}</span></a></li>
+      <li><a href={contacts.whatsapp} target="_blank" rel="noopener"><WhatsApp size={22} /><span><small>WhatsApp</small>Abrir conversa</span></a></li>
     </ul>
     <ul class="ct-facts" slot="aside" data-reveal style="--d:.2s">
       <li><span class="num">60</span><span>minutos com a diretoria ou o comitê de riscos</span></li>
@@ -255,6 +270,30 @@ const pillarsHome = [
       <li><span class="num">3</span><span>prioridades para agir, com dono e prazo</span></li>
     </ul>
   </ArtSection>
+
+  <!-- ============ MANAGEMENT (penúltima seção, antes do rodapé) ============ -->
+  <section class="section section--tint section--line mgmt" id="management" aria-labelledby="mg-t">
+    <span class="fx-side fx-side--left">// management</span>
+    <div class="wrap">
+      <SectionHead id="mg-t" title="Management" accent="Quasar." lead="Quem conduz a Quasar e fala diretamente com conselhos, CEOs, CFOs e diretores jurídicos.">
+        <a href="/sobre/#lideranca" class="btn btn-ghost">Ver os currículos<Icon name="arrow-right" /></a>
+      </SectionHead>
+      <div class="mg-grid">
+        {management.map((m, i) => (
+          <a href={`/sobre/#${m.id}`} class="mg-card card" data-reveal style={`--d:${i * 0.08}s`}>
+            <span class="mg-photo">
+              {m.photo ? <img src={m.photo} alt={m.name} width="960" height="1200" loading="lazy" /> : m.slot && isReady(m.slot) ? <Art id={m.slot} alt={m.name} /> : <span class="mg-mono" role="img" aria-label={m.name}>{m.mono}</span>}
+            </span>
+            <span class="mg-body">
+              <span class="mg-role">{m.role}</span>
+              <strong class="mg-name">{m.name}</strong>
+              <span class="link">Ver currículo<Icon name="arrow-right" /></span>
+            </span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
 </Base>
 
 <style>
@@ -290,14 +329,34 @@ const pillarsHome = [
   .seals { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin-top: 34px; }
   .seals li { display: inline-flex; align-items: center; gap: 9px; padding: 10px 16px; border-radius: 999px; border: 1px solid var(--line-2); background: rgb(3 7 11 / 0.55); backdrop-filter: blur(8px); font-size: 0.9rem; font-weight: 500; color: var(--text); }
   .seals :global(svg) { color: var(--cyan-hi); }
-  .founders { display: flex; align-items: center; gap: 16px 18px; flex-wrap: wrap; margin-top: 40px; padding-top: 30px; border-top: 1px solid rgb(53 198 240 / 0.18); }
-  .avatars { display: flex; }
-  .avatars img, .avatars :global(.av-pic img) { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; border: 2px solid var(--bg); box-shadow: 0 0 0 1px var(--line-2); }
-  .avatars :global(.av-pic) { margin-left: -12px; }
-  .av-mono { margin-left: -12px; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; border: 2px solid var(--bg); box-shadow: 0 0 0 1px var(--line-2); background: linear-gradient(135deg, #0E2733, #1A1840); color: var(--cyan-2, #35C6F0); font-family: var(--font-mono, 'JetBrains Mono Variable', monospace); font-size: 13px; letter-spacing: .08em; font-weight: 600; }
-  .founders p small { display: block; font-size: 0.78rem; color: var(--text-4); }
-  .founders p strong { display: block; color: #fff; font-weight: 600; }
-  .founders .link { margin-left: auto; }
+
+  /* FAIXA CLARA */
+  .brandband { position: relative; background: #fff; color: #0B1B26; padding-block: clamp(64px, 7vw, 112px); }
+  .bb-in { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(36px, 6vw, 110px); align-items: center; }
+  .bb-logo { width: min(100%, 460px); height: auto; }
+  .bb-lead { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.3rem, 2vw, 1.85rem); line-height: 1.35; letter-spacing: -0.025em; color: #0B1B26; }
+  .bb-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 26px; font-weight: 600; color: #007FAA; }
+  .bb-link:hover { color: #0B1B26; }
+  .bb-sponsor { margin-top: clamp(48px, 5vw, 72px); display: grid; grid-template-columns: auto auto minmax(0, 1fr) auto; align-items: center; gap: 16px 32px; padding: 24px 30px; border-radius: 18px; border: 1px solid #DCE6EC; background: #F5F8FA; transition: border-color 0.25s, box-shadow 0.3s; }
+  .bb-sponsor:hover { border-color: #00A3D6; box-shadow: 0 24px 50px -30px rgb(0 100 140 / 0.45); }
+  .bb-sponsor img { height: 54px; width: auto; }
+  .bb-sp-k { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; color: #007FAA; font-weight: 600; }
+  .bb-sp-t { color: #3D5563; font-size: 0.95rem; line-height: 1.5; }
+  .bb-sp-t strong { color: #0B1B26; }
+  .bb-sp-go { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: #007FAA; white-space: nowrap; }
+
+  /* MANAGEMENT */
+  .mg-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .mg-card { display: flex; flex-direction: column; padding: 14px; transition: border-color 0.3s, transform 0.4s var(--ease); }
+  .mg-card:hover { border-color: rgb(53 198 240 / 0.5); transform: translateY(-4px); }
+  .mg-photo { position: relative; display: block; aspect-ratio: 4 / 5; border-radius: 12px; overflow: hidden; background: #08131B; }
+  .mg-photo img, .mg-photo :global(img) { width: 100%; height: 100%; object-fit: cover; transition: transform 1s var(--ease); }
+  .mg-card:hover .mg-photo img, .mg-card:hover .mg-photo :global(img) { transform: scale(1.04); }
+  .mg-mono { position: absolute; inset: 0; display: grid; place-items: center; background: radial-gradient(120% 90% at 30% 20%, rgba(53, 198, 240, .18), transparent 60%), radial-gradient(90% 80% at 80% 90%, rgba(124, 92, 255, .2), transparent 60%), #08131B; font-family: var(--font-display); font-weight: 800; font-size: clamp(3.5rem, 7vw, 6rem); letter-spacing: -0.04em; color: #35C6F0; }
+  .mg-body { display: grid; gap: 6px; padding: 20px 10px 10px; }
+  .mg-role { color: var(--cyan-hi); font-weight: 600; font-size: 0.88rem; }
+  .mg-name { font-family: var(--font-display); font-weight: 800; color: #fff; font-size: clamp(1.3rem, 1.8vw, 1.6rem); letter-spacing: -0.025em; line-height: 1.2; }
+  .mg-body .link { margin-top: 10px; }
 
   /* DOIS PILARES */
   .pillars2 { overflow: hidden; }
@@ -397,6 +456,8 @@ const pillarsHome = [
     .hero-in { grid-template-columns: minmax(0, 1fr); }
     .hero-card { display: none; }
     .fr-grid, .in-grid { grid-template-columns: 1fr 1fr; }
+    .bb-sponsor { grid-template-columns: auto minmax(0, 1fr); }
+    .bb-sp-k { grid-column: 1 / -1; }
   }
   @media (max-width: 900px) {
     .p2-grid { grid-template-columns: 1fr; }
@@ -406,11 +467,20 @@ const pillarsHome = [
     .hero-scroll { display: none !important; }
     .hero :global(.hero-flow) { display: none; }
     .ct-facts { justify-self: stretch; width: 100%; margin-top: 12px; }
+    .bb-in { grid-template-columns: 1fr; }
+    .bb-logo { width: min(80%, 360px); }
+    .mg-grid { grid-template-columns: 1fr 1fr; }
   }
   @media (max-width: 680px) {
     .fr-grid, .in-grid { grid-template-columns: 1fr; }
     .car-item { flex-basis: 84vw; }
-    .founders .link { margin-left: 0; }
+    .bb-sponsor { grid-template-columns: 1fr; padding: 22px; }
+    .bb-sponsor img { height: 46px; }
+    .mg-grid { grid-template-columns: 1fr; }
+    .mg-card { flex-direction: row; align-items: center; gap: 16px; padding: 12px; }
+    .mg-photo { width: 104px; flex: none; }
+    .mg-mono { font-size: 2rem; }
+    .mg-body { padding: 4px 0; }
     .car-ctrl { width: 100%; }
   }
 </style>

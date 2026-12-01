@@ -1,0 +1,93 @@
+---
+// Formulário de contato em janela (abre em qualquer link com data-contact).
+// Envio: ainda não conectado. Os dados vão para o Zoho CRM (Web-to-Lead), a alinhar com o André;
+// quando o formulário do Zoho for gerado, trocar o desafio abaixo pelo CAPTCHA dele e apontar o action.
+import Icon from './Icon.astro';
+---
+<dialog class="cmodal" id="contato-form" aria-labelledby="cm-t" data-contact-modal>
+  <form class="cm-form" novalidate data-contact-form>
+    <button type="button" class="cm-close" aria-label="Fechar" data-contact-close><Icon name="x" size={20} /></button>
+    <p class="mono cm-kicker">contato</p>
+    <h2 id="cm-t" class="cm-title">Fale com a <span class="grad">Quasar.</span></h2>
+    <p class="cm-lead">Deixe seus dados e um consultor da Quasar retorna em até 1 dia útil.</p>
+    <div class="form-grid">
+      <div class="field span-2"><label for="c-nome">Nome completo</label><input class="input" id="c-nome" name="nome" required autocomplete="name" /></div>
+      <div class="field"><label for="c-empresa">Empresa</label><input class="input" id="c-empresa" name="empresa" required autocomplete="organization" /></div>
+      <div class="field"><label for="c-cargo">Cargo / Função</label><input class="input" id="c-cargo" name="cargo" required autocomplete="organization-title" placeholder="Ex.: CEO, CFO, CISO" /></div>
+      <div class="field"><label for="c-whats">WhatsApp</label><input class="input" id="c-whats" name="whatsapp" type="tel" required autocomplete="tel" inputmode="tel" placeholder="(11) 90000-0000" pattern="[0-9()+\-\s]{10,}" /></div>
+      <div class="field"><label for="c-email">E-mail corporativo</label><input class="input" id="c-email" name="email" type="email" required autocomplete="email" placeholder="nome@empresa.com.br" /></div>
+      <div class="field span-2 cm-captcha">
+        <label for="c-cap">Verificação: quanto é <b data-cap-q>?</b></label>
+        <input class="input" id="c-cap" name="captcha" required inputmode="numeric" autocomplete="off" />
+      </div>
+      <label class="check span-2"><input type="checkbox" name="consent" required /><span>Autorizo a Quasar a usar estes dados para entrar em contato comigo, conforme a LGPD. Não compartilhamos seus dados com terceiros.</span></label>
+      <input type="text" name="site" class="cm-hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    </div>
+    <button type="submit" class="btn btn-primary btn-block">Enviar<Icon name="arrow-right" /></button>
+    <p class="form-ok" role="status" hidden><Icon name="circle-check" size={20} />Recebemos seus dados. Um consultor da Quasar retorna em até 1 dia útil.</p>
+    <p class="form-err" role="alert" hidden data-contact-err>Preencha todos os campos, confira a verificação e aceite o termo para continuar.</p>
+  </form>
+</dialog>
+
+<style>
+  .cmodal { margin: auto; width: min(640px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); padding: 0; border: 1px solid var(--line-2); border-radius: 20px; background: rgb(6 13 19 / 0.98); color: var(--text); box-shadow: 0 50px 120px -30px rgb(0 0 0 / 0.95); overflow: auto; }
+  .cmodal::backdrop { background: rgb(2 5 8 / 0.72); backdrop-filter: blur(6px); }
+  .cmodal[open] { animation: cm-in 0.35s var(--ease); }
+  @keyframes cm-in { from { opacity: 0; transform: translateY(12px) scale(0.98); } }
+  .cm-form { position: relative; display: grid; gap: 22px; padding: clamp(24px, 4vw, 40px); }
+  .cm-close { position: absolute; top: 16px; right: 16px; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; color: var(--text-3); border: 1px solid var(--line); transition: color 0.2s, border-color 0.2s; }
+  .cm-close:hover { color: #fff; border-color: var(--cyan-hi); }
+  .cm-kicker { color: var(--cyan-hi); font-size: 0.66rem; }
+  .cm-title { font-family: var(--font-display); font-weight: 800; color: #fff; font-size: clamp(1.6rem, 3vw, 2.1rem); letter-spacing: -0.03em; line-height: 1.1; margin-top: -12px; }
+  .cm-lead { color: var(--text-3); margin-top: -8px; }
+  .cm-captcha b { color: #fff; font-family: var(--font-mono); font-weight: 600; }
+  .cm-captcha .input { max-width: 160px; }
+  .cm-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  @media (prefers-reduced-motion: reduce) { .cmodal[open] { animation: none; } }
+</style>
+
+<script>
+  const modal = document.querySelector<HTMLDialogElement>('[data-contact-modal]');
+  if (modal) {
+    const form = modal.querySelector<HTMLFormElement>('[data-contact-form]')!;
+    const q = form.querySelector<HTMLElement>('[data-cap-q]')!;
+    const cap = form.querySelector<HTMLInputElement>('[name="captcha"]')!;
+    const err = form.querySelector<HTMLElement>('[data-contact-err]')!;
+    let answer = 0;
+    const newChallenge = () => {
+      const a = 2 + Math.floor(Math.random() * 8);
+      const b = 1 + Math.floor(Math.random() * 9);
+      answer = a + b;
+      q.textContent = `${a} + ${b}?`;
+      cap.value = '';
+    };
+    const open = () => {
+      if (!form.classList.contains('sent')) newChallenge();
+      modal.showModal();
+      document.documentElement.style.overflow = 'hidden';
+      setTimeout(() => form.querySelector<HTMLInputElement>('#c-nome')?.focus(), 60);
+    };
+    modal.addEventListener('close', () => { document.documentElement.style.overflow = ''; });
+    modal.addEventListener('click', (e) => { if (e.target === modal) modal.close(); });
+    form.querySelector('[data-contact-close]')!.addEventListener('click', () => modal.close());
+    document.addEventListener('click', (e) => {
+      const t = (e.target as Element).closest('[data-contact]');
+      if (!t) return;
+      e.preventDefault();
+      open();
+    });
+    if (location.hash === '#contato-form') open();
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const capOk = Number(cap.value.trim()) === answer;
+      cap.setCustomValidity(capOk ? '' : 'Resposta incorreta.');
+      const ok = form.checkValidity() && !(form.elements.namedItem('site') as HTMLInputElement).value;
+      err.hidden = ok;
+      if (!ok) { form.reportValidity(); if (!capOk) newChallenge(); return; }
+      // TODO Zoho CRM: enviar os campos (nome, empresa, cargo, whatsapp, email, consent) ao Web-to-Lead.
+      form.querySelector<HTMLElement>('.form-ok')!.hidden = false;
+      form.classList.add('sent');
+      form.querySelectorAll<HTMLInputElement>('input, button[type="submit"]').forEach((el) => (el.disabled = true));
+    });
+  }
+</script>

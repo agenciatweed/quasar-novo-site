@@ -15,7 +15,7 @@ const c = categories[cat];
 const other: CatKey = cat === 'consultoria' ? 'servicos-gerenciados' : 'consultoria';
 const list = servicesBy(cat);
 const copy = cat === 'consultoria'
-  ? { title: 'Estratégia, governança e conformidade', accent: 'na língua do conselho.', intro: 'A Consultoria Estratégica traduz risco cibernético em impacto financeiro, jurídico e operacional — e desenha o caminho para reduzi-lo, com prioridade, dono e prazo. Do mapa de riscos à certificação, da LGPD à prontidão pós-quântica.', how: ['Diagnóstico executivo e mapa por camada', 'Plano priorizado por risco e retorno', 'Implementação acompanhada e evidências auditáveis', 'Relatório periódico para o conselho'] }
+  ? { title: 'Estratégia, governança e conformidade', accent: 'na língua da liderança.', intro: 'A Consultoria Estratégica traduz risco cibernético em impacto financeiro, jurídico e operacional — e desenha o caminho para reduzi-lo, com prioridade, dono e prazo. Do mapa de riscos à certificação, da LGPD à prontidão pós-quântica.', how: ['Diagnóstico executivo e mapa por camada', 'Plano priorizado por risco e retorno', 'Implementação acompanhada e evidências auditáveis', 'Relatório periódico para o conselho'] }
   : { title: 'Proteção contínua,', accent: '24 horas por dia.', intro: 'Os Serviços Gerenciados operam a defesa no dia a dia: monitoramento 24x7, detecção e resposta, gestão contínua de exposição e proteção de identidades e dados — sem sobrecarregar a equipe interna e com relatórios executivos mensais.', how: ['Onboarding e integração do ambiente', 'Monitoramento e resposta conforme playbooks acordados', 'Gestão contínua de exposição e correções', 'Relatórios mensais de postura para a diretoria'] };
 ---
 <Base title={c.title} description={c.lead}>

@@ -11,13 +11,11 @@ export const brand = {
     'A Quasar une ciência aplicada, IA e criptografia de nova geração para antecipar ameaças. Transforma isso em proteção concreta em cada camada da empresa, explicada na língua de quem decide.',
   mission: 'Converter ciência aplicada em segurança que antecipa ameaças e sustenta decisões críticas.',
   hexSide: '0x51 0x55 0x41 0x53 0x41 0x52 · ML-KEM-768 · AES-256-GCM',
-  statusSide: '// quasar-sec · status: antecipando',
 };
 
 export const contacts = {
   email: 'contato@quasar.ia.br',
-  phone: '+55 (11) 99910-1000',
-  phoneHref: 'tel:+5511999101000',
+  whatsapp: 'https://wa.me/5511999101000',
   city: 'São Paulo · SP',
   linkedin: 'https://www.linkedin.com/company/quasar-ia',
   instagram: 'https://www.instagram.com/quasar.ia.br',

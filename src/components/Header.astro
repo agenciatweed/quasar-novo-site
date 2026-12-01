@@ -14,11 +14,10 @@ const isOn = (href: string) => path.startsWith(href);
 <header class="site-header" data-header>
   <div class="util">
     <div class="wrap util-in">
-      <span class="mono util-status"><span class="pulse" aria-hidden="true"></span>{brand.statusSide.replace('// ', '')}</span>
       <nav class="util-links" aria-label="Atalhos">
         <a href="/raio-x/">Raio-X Quasar</a>
-        <a href="/newsletter/">Newsletter Ciber no Conselho</a>
-        <a href="/diagnostico-executivo/">Contato</a>
+        <a href="/newsletter/">Newsletter</a>
+        <a href="/diagnostico-executivo/" data-contact>Contato</a>
         <a href={contacts.linkedin} target="_blank" rel="noopener" aria-label="LinkedIn da Quasar"><Icon name="linkedin" size={15} /></a>
         <a href={contacts.instagram} target="_blank" rel="noopener" aria-label="Instagram da Quasar"><Icon name="instagram" size={16} /></a>
       </nav>
@@ -98,8 +97,8 @@ const isOn = (href: string) => path.startsWith(href);
       {links.map((l) => <a href={l.href} class="drawer-link">{l.label}</a>)}
       <a href="/raio-x/" class="drawer-link">Raio-X Quasar</a>
       <a href="/newsletter/" class="drawer-link">Newsletter</a>
+      <a href="/diagnostico-executivo/" class="drawer-link" data-contact>Contato</a>
       <a href="/diagnostico-executivo/" class="btn btn-primary btn-block drawer-cta">Fale com um especialista</a>
-      <p class="mono drawer-status">{brand.statusSide}</p>
     </nav>
   </div>
 </header>
@@ -110,16 +109,13 @@ const isOn = (href: string) => path.startsWith(href);
   .site-header.scrolled .util { height: 0; opacity: 0; border-bottom-color: transparent; }
 
   .util { height: 36px; overflow: hidden; border-bottom: 1px solid rgb(22 50 63 / 0.55); transition: height 0.4s var(--ease), opacity 0.3s; }
-  .util-in { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-  .util-status { display: inline-flex; align-items: center; gap: 10px; font-size: 0.66rem; color: rgb(53 198 240 / 0.7); }
-  .pulse { width: 6px; height: 6px; border-radius: 50%; background: var(--cyan-hi); box-shadow: 0 0 0 0 rgb(53 198 240 / 0.6); animation: pulse 2.4s infinite; }
-  @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgb(53 198 240 / 0.6); } 70% { box-shadow: 0 0 0 8px rgb(53 198 240 / 0); } 100% { box-shadow: 0 0 0 0 rgb(53 198 240 / 0); } }
+  .util-in { height: 100%; display: flex; align-items: center; justify-content: flex-end; gap: 24px; }
   .util-links { display: flex; align-items: center; gap: 22px; font-size: 0.8rem; color: var(--text-3); }
   .util-links a { display: inline-flex; align-items: center; transition: color 0.2s; }
   .util-links a:hover { color: var(--cyan-hi); }
 
   .bar-in { height: var(--header-h); display: flex; align-items: center; gap: 28px; }
-  .logo img { height: 52px; width: auto; }
+  .logo img { height: 62px; width: auto; }
   .nav { margin-left: auto; }
   .nav > ul { list-style: none; display: flex; align-items: center; gap: 4px; }
   .nav-link { position: relative; display: inline-flex; align-items: center; gap: 6px; height: 44px; padding: 0 14px; border-radius: 999px; font-size: 0.94rem; font-weight: 500; color: var(--text-2); transition: color 0.2s, background-color 0.2s; }
@@ -169,14 +165,13 @@ const isOn = (href: string) => path.startsWith(href);
   .drawer-group li a :global(svg) { color: var(--cyan-hi); flex: none; }
   .drawer-all { color: var(--cyan-hi) !important; font-weight: 600; }
   .drawer-cta { margin-top: 28px; }
-  .drawer-status { margin-top: 24px; color: rgb(53 198 240 / 0.55); font-size: 0.66rem; }
 
   @media (max-width: 1240px) { .raiox-link { display: none; } .nav-link { padding: 0 11px; font-size: 0.9rem; } }
   @media (max-width: 1100px) {
     .util, .nav, .bar-actions .btn { display: none; }
     .burger { display: block; }
     .bar-actions { margin-left: auto; }
-    .logo img { height: 40px; }
+    .logo img { height: 48px; }
   }
 </style>
 

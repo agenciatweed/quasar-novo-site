@@ -272,3 +272,13 @@ a.card:hover, .card-link:hover { border-color: var(--line-2); box-shadow: 0 30px
 .form-ok { display: flex; align-items: center; gap: 10px; color: var(--cyan-hi); font-weight: 600; font-size: 0.95rem; }
 .form-err { color: #ffb4a8; font-size: 0.88rem; }
 .form-ok[hidden], .form-err[hidden] { display: none; }
+
+/* ---------- logo: aplicação 100% branca (manual de marca, fundo escuro) com relevo ---------- */
+.logo img, .flogo {
+  filter: brightness(0) invert(1)
+    drop-shadow(0 1px 0 rgb(176 206 222))
+    drop-shadow(0 1px 0 rgb(98 140 162))
+    drop-shadow(0 1px 0 rgb(44 74 92))
+    drop-shadow(0 6px 8px rgb(0 0 0 / 0.55))
+    drop-shadow(0 0 18px rgb(53 198 240 / 0.22));
+}
