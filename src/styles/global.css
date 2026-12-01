@@ -272,3 +272,6 @@ a.card:hover, .card-link:hover { border-color: var(--line-2); box-shadow: 0 30px
 .form-ok { display: flex; align-items: center; gap: 10px; color: var(--cyan-hi); font-weight: 600; font-size: 0.95rem; }
 .form-err { color: #ffb4a8; font-size: 0.88rem; }
 .form-ok[hidden], .form-err[hidden] { display: none; }
+
+/* Teste: logo 100% branco em fundo escuro (manual de marca). Ramo logo-branco. */
+.logo img, .flogo { filter: brightness(0) invert(1); }
