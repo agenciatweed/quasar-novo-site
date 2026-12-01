@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/insights/quasar-e-amsi",
+      "destination": "/insights/antecipacao-e-execucao/",
+      "statusCode": 301
+    },
+    {
+      "source": "/insights/quasar-e-amsi/",
+      "destination": "/insights/antecipacao-e-execucao/",
+      "statusCode": 301
+    }
+  ]
+}
